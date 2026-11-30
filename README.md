@@ -2,9 +2,10 @@
 
 ## Repository contents
 - `thesis/` – Thesis manuscript
-- `presentation/` – Defense slides
+- `WSA2026/` – Conference slides
 - `experiments/` – Experimental results and analysis
 - `figures/` – Images used in the thesis
+- `presentation/` – Defense slides
 
 ## Implementation
 The source code used in this thesis is available at:
